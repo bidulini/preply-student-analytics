@@ -2,6 +2,8 @@
 
 ## Project Overview
 
+![Preply Student Analytics Dashboard](dashboard-preview.png)
+
 This project explores student data from an online tutoring business using **Microsoft Power BI**. The goal was to transform a raw student roster into an interactive dashboard that provides insights into student status, trial-to-paid conversion, cancellations, corporate students, and current lesson package utilization.
 
 The project uses anonymized student records and focuses on practical business questions that can support better understanding of student engagement and business performance.
